@@ -1,2 +1,1 @@
 # 9digit_recognition_simple_nn
-# 9digit_recognition_simple_nn
